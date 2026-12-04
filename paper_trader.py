@@ -45,11 +45,13 @@ def handle_bar(bar, e, a, up, dn, s, args, sym):
         cur_stop = s["stop"]
         hit = (l <= cur_stop) if side == 1 else (h >= cur_stop)
         if hit:
-            pnl = side*(cur_stop-entry)*s["qty"] - 2*FEE*entry*s["qty"]
+            # the stop fills at the stop price, or at the bar's open if the bar already opened beyond it
+            px = min(cur_stop, o) if side == 1 else max(cur_stop, o)
+            pnl = side*(px-entry)*s["qty"] - 2*FEE*entry*s["qty"]
             s["equity"] += pnl
             s["trades"] += 1
             if pnl > 0: s["wins"] += 1
-            log(sym, f"  EXIT {'LONG' if side==1 else 'SHORT'} @ {cur_stop:.6f}  "
+            log(sym, f"  EXIT {'LONG' if side==1 else 'SHORT'} @ {px:.6f}  "
                      f"PnL {pnl:+.2f}  equity {s['equity']:.2f}  (WR {s['wins']}/{s['trades']})")
             s.update({"side":0,"entry":0.0,"R":0.0,"peak":0.0,"qty":0.0,"stop":0.0})
         else:
