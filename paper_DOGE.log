@@ -1619,3 +1619,5 @@
 [2026-12-17 21:07:13] === PAPER live DOGE/USD 4h | equity $10,455.85 | k1.5 activate2.0R risk2% ===
 [2026-12-17 21:07:16] bar 2026-12-17 16:00:00  close 0.047293  side -1  equity 10455.85
 [2026-12-17 21:07:16]   EXIT SHORT @ 0.047559  PnL -5.09  equity 10450.76  (WR 4/19)
+[2026-12-18 01:25:10] === PAPER live DOGE/USD 4h | equity $10,450.76 | k1.5 activate2.0R risk2% ===
+[2026-12-18 01:25:12] bar 2026-12-17 20:00:00  close 0.045592  side 0  equity 10450.76
