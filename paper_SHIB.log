@@ -1700,3 +1700,6 @@
 [2026-12-24 22:45:19] bar 2026-12-24 16:00:00  close 0.000003  side 0  equity 10585.47
 [2026-12-25 02:59:44] === PAPER live SHIB/USD 4h | equity $10,585.47 | k1.5 activate2.0R risk2% ===
 [2026-12-25 02:59:46] bar 2026-12-24 20:00:00  close 0.000003  side 0  equity 10585.47
+[2026-12-25 10:16:09] === PAPER live SHIB/USD 4h | equity $10,585.47 | k1.5 activate2.0R risk2% ===
+[2026-12-25 10:16:12] bar 2026-12-25 00:00:00  close 0.000003  side 0  equity 10585.47
+[2026-12-25 10:16:12] bar 2026-12-25 04:00:00  close 0.000003  side 0  equity 10585.47
