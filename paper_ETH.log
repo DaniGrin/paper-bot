@@ -1699,3 +1699,5 @@
 [2026-12-25 17:38:43] bar 2026-12-25 12:00:00  close 1573.320000  side 1  equity 10214.57
 [2026-12-25 22:45:15] === PAPER live ETH/USD 4h | equity $10,214.57 | k1.5 activate2.0R risk2% ===
 [2026-12-25 22:45:18] bar 2026-12-25 16:00:00  close 1575.700000  side 1  equity 10214.57
+[2026-12-26 02:55:27] === PAPER live ETH/USD 4h | equity $10,214.57 | k1.5 activate2.0R risk2% ===
+[2026-12-26 02:55:29] bar 2026-12-25 20:00:00  close 1587.900000  side 1  equity 10214.57
