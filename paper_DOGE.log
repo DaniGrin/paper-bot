@@ -1763,3 +1763,6 @@
 [2027-01-01 06:35:05] === PAPER live DOGE/USD 4h | equity $10,234.04 | k1.5 activate2.0R risk2% ===
 [2027-01-01 06:35:08] bar 2026-12-31 20:00:00  close 0.046098  side 0  equity 10234.04
 [2027-01-01 06:35:08] bar 2027-01-01 00:00:00  close 0.046087  side 0  equity 10234.04
+[2027-01-01 15:44:23] === PAPER live DOGE/USD 4h | equity $10,234.04 | k1.5 activate2.0R risk2% ===
+[2027-01-01 15:44:26] bar 2027-01-01 04:00:00  close 0.046358  side 0  equity 10234.04
+[2027-01-01 15:44:26] bar 2027-01-01 08:00:00  close 0.046487  side 0  equity 10234.04
